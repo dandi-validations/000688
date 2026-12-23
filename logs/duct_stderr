@@ -1,0 +1,143 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:17:50,460 [    INFO] Validating 111 files
+2026-12-23 14:18:02,705 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:02,815 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:03,002 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:03,022 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:03,072 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:03,370 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:03,703 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:04,004 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:18:04,205 [    INFO] [1/111] sub-M/sub-M_ses-CO-20141203_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:04,312 [    INFO] [2/111] sub-M/sub-M_ses-CO-20150623_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:04,407 [    INFO] [3/111] sub-M/sub-M_ses-CO-20150617_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:04,493 [    INFO] [4/111] sub-M/sub-M_ses-CO-20150625_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:04,704 [    INFO] [5/111] sub-M/sub-M_ses-RT-20140224_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:04,920 [    INFO] [6/111] sub-M/sub-M_ses-CO-20150616_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:05,360 [    INFO] [7/111] sub-M/sub-M_ses-CO-20150626_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:06,071 [    INFO] [8/111] sub-M/sub-M_ses-CO-20150512_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:07,914 [    INFO] [9/111] sub-M/sub-M_ses-CO-20140306_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:08,228 [    INFO] [10/111] sub-M/sub-M_ses-CO-20140303_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:08,288 [    INFO] [11/111] sub-M/sub-M_ses-RT-20140221_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:08,350 [    INFO] [12/111] sub-M/sub-M_ses-CO-20140217_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:08,589 [    INFO] [13/111] sub-M/sub-M_ses-RT-20140214_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:08,994 [    INFO] [14/111] sub-M/sub-M_ses-CO-20140626_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:09,047 [    INFO] [15/111] sub-M/sub-M_ses-CO-20140203_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:10,667 [    INFO] [16/111] sub-M/sub-M_ses-CO-20140929_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:11,884 [    INFO] [17/111] sub-M/sub-M_ses-CO-20140627_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:12,406 [    INFO] [18/111] sub-M/sub-M_ses-CO-20140307_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:12,509 [    INFO] [19/111] sub-M/sub-M_ses-CO-20140304_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:12,659 [    INFO] [20/111] sub-M/sub-M_ses-CO-20150511_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:12,724 [    INFO] [21/111] sub-M/sub-M_ses-CO-20150612_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:12,862 [    INFO] [22/111] sub-M/sub-M_ses-RT-20140115_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:13,194 [    INFO] [23/111] sub-M/sub-M_ses-RT-20140116_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:14,032 [    INFO] [24/111] sub-M/sub-M_ses-CO-20150615_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:15,711 [    INFO] [25/111] sub-M/sub-M_ses-CO-20150610_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:16,086 [    INFO] [26/111] sub-M/sub-M_ses-RT-20140114_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:16,104 [    INFO] [27/111] sub-M/sub-M_ses-CO-20150611_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:16,768 [    INFO] [28/111] sub-M/sub-M_ses-CO-20140218_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:16,959 [    INFO] [29/111] sub-C/sub-C_ses-CO-20160921_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:17,073 [    INFO] [30/111] sub-C/sub-C_ses-CO-20151120_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:17,135 [    INFO] [31/111] sub-C/sub-C_ses-CO-20150319_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:17,757 [    INFO] [32/111] sub-C/sub-C_ses-CO-20151117_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:19,561 [    INFO] [33/111] sub-C/sub-C_ses-CO-20161021_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:19,761 [    INFO] [34/111] sub-C/sub-C_ses-CO-20150629_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:20,117 [    INFO] [35/111] sub-C/sub-C_ses-CO-20131220_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:20,464 [    INFO] [36/111] sub-C/sub-C_ses-CO-20160912_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:20,966 [    INFO] [37/111] sub-C/sub-C_ses-CO-20150630_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:21,143 [    INFO] [38/111] sub-C/sub-C_ses-RT-20150318_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:21,494 [    INFO] [39/111] sub-C/sub-C_ses-CO-20150716_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:21,545 [    INFO] [40/111] sub-C/sub-C_ses-CO-20160915_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:23,394 [    INFO] [41/111] sub-C/sub-C_ses-CO-20150708_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:23,681 [    INFO] [42/111] sub-C/sub-C_ses-RT-20131010_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:24,206 [    INFO] [43/111] sub-C/sub-C_ses-CO-20150313_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:24,713 [    INFO] [44/111] sub-C/sub-C_ses-CO-20150713_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:25,182 [    INFO] [45/111] sub-C/sub-C_ses-RT-20150320_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:25,311 [    INFO] [46/111] sub-C/sub-C_ses-RT-20131009_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:25,358 [    INFO] [47/111] sub-C/sub-C_ses-RT-20131213_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:25,915 [    INFO] [48/111] sub-C/sub-C_ses-RT-20150316_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:27,303 [    INFO] [49/111] sub-C/sub-C_ses-CO-20150701_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:27,382 [    INFO] [50/111] sub-C/sub-C_ses-RT-20131028_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:28,650 [    INFO] [51/111] sub-C/sub-C_ses-RT-20131209_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:28,716 [    INFO] [52/111] sub-C/sub-C_ses-RT-20150317_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:28,968 [    INFO] [53/111] sub-C/sub-C_ses-RT-20131212_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:29,090 [    INFO] [54/111] sub-C/sub-C_ses-CO-20151116_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:29,398 [    INFO] [55/111] sub-C/sub-C_ses-CO-20150309_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:30,094 [    INFO] [56/111] sub-C/sub-C_ses-CO-20150703_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:31,025 [    INFO] [57/111] sub-C/sub-C_ses-CO-20131022_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:31,861 [    INFO] [58/111] sub-C/sub-C_ses-CO-20161007_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:32,566 [    INFO] [59/111] sub-C/sub-C_ses-CO-20151201_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:33,208 [    INFO] [60/111] sub-C/sub-C_ses-CO-20150312_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:33,318 [    INFO] [61/111] sub-C/sub-C_ses-CO-20161005_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:33,464 [    INFO] [62/111] sub-C/sub-C_ses-CO-20150706_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:33,779 [    INFO] [63/111] sub-C/sub-C_ses-CO-20161006_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:34,411 [    INFO] [64/111] sub-C/sub-C_ses-CO-20151109_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:34,759 [    INFO] [65/111] sub-C/sub-C_ses-CO-20151113_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:35,649 [    INFO] [66/111] sub-C/sub-C_ses-CO-20131203_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:36,432 [    INFO] [67/111] sub-C/sub-C_ses-RT-20131210_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:36,999 [    INFO] [68/111] sub-C/sub-C_ses-CO-20151103_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:37,214 [    INFO] [69/111] sub-C/sub-C_ses-CO-20150714_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:37,495 [    INFO] [70/111] sub-C/sub-C_ses-CO-20160929_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:37,533 [    INFO] [71/111] sub-C/sub-C_ses-CO-20151104_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:38,318 [    INFO] [72/111] sub-C/sub-C_ses-CO-20151110_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:38,466 [    INFO] [73/111] sub-C/sub-C_ses-CO-20131204_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:39,424 [    INFO] [74/111] sub-C/sub-C_ses-CO-20160914_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:40,062 [    INFO] [75/111] sub-C/sub-C_ses-CO-20151112_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:40,410 [    INFO] [76/111] sub-C/sub-C_ses-CO-20160919_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:41,245 [    INFO] [77/111] sub-C/sub-C_ses-CO-20160909_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:41,537 [    INFO] [78/111] sub-C/sub-C_ses-RT-20131029_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:41,540 [    INFO] [79/111] sub-C/sub-C_ses-RT-20131011_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:42,075 [    INFO] [80/111] sub-C/sub-C_ses-CO-20131031_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:42,308 [    INFO] [81/111] sub-C/sub-C_ses-CO-20150710_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:43,808 [    INFO] [82/111] sub-C/sub-C_ses-CO-20150707_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:44,148 [    INFO] [83/111] sub-C/sub-C_ses-CO-20150709_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:44,897 [    INFO] [84/111] sub-C/sub-C_ses-CO-20150311_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:45,278 [    INFO] [85/111] sub-C/sub-C_ses-CO-20161011_behavior+ecephys.nwb: 2 issues
+2026-12-23 14:18:45,544 [    INFO] [86/111] sub-C/sub-C_ses-CO-20131023_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:45,720 [    INFO] [87/111] sub-C/sub-C_ses-CO-20161013_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:46,199 [    INFO] [88/111] sub-C/sub-C_ses-CO-20151119_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:46,322 [    INFO] [89/111] sub-C/sub-C_ses-CO-20131101_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:47,471 [    INFO] [90/111] sub-C/sub-C_ses-CO-20131003_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:47,695 [    INFO] [91/111] sub-C/sub-C_ses-CO-20131219_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:48,599 [    INFO] [92/111] sub-C/sub-C_ses-CO-20150715_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:48,925 [    INFO] [93/111] sub-C/sub-C_ses-RT-20131218_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:49,276 [    INFO] [94/111] sub-C/sub-C_ses-CO-20160923_behavior+ecephys.nwb: 2 issues
+2026-12-23 14:18:49,651 [    INFO] [95/111] sub-C/sub-C_ses-RT-20131217_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:49,746 [    INFO] [96/111] sub-C/sub-C_ses-CO-20151106_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:50,243 [    INFO] [97/111] sub-T/sub-T_ses-CO-20130903_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:51,453 [    INFO] [98/111] sub-T/sub-T_ses-RT-20130830_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:51,607 [    INFO] [99/111] sub-T/sub-T_ses-CO-20130823_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:52,373 [    INFO] [100/111] sub-T/sub-T_ses-RT-20130910_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:52,647 [    INFO] [101/111] sub-T/sub-T_ses-RT-20130822_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:53,012 [    INFO] [102/111] sub-T/sub-T_ses-CO-20130905_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:53,394 [    INFO] [103/111] sub-T/sub-T_ses-CO-20130819_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:53,758 [    INFO] [104/111] sub-T/sub-T_ses-RT-20130906_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:54,383 [    INFO] [105/111] sub-T/sub-T_ses-CO-20130909_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:55,124 [    INFO] [106/111] sub-T/sub-T_ses-RT-20130820_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:55,445 [    INFO] [107/111] sub-T/sub-T_ses-CO-20130821_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:56,232 [    INFO] [108/111] sub-J/sub-J_ses-CO-20160407_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:56,408 [    INFO] [109/111] sub-T/sub-T_ses-RT-20130904_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:56,427 [    INFO] [110/111] sub-J/sub-J_ses-CO-20160405_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:56,740 [    INFO] [111/111] sub-J/sub-J_ses-CO-20160406_behavior+ecephys.nwb: 5 issues
+2026-12-23 14:18:57,958 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 660
+By severity:
+  WARNING: 549
+  INFO: 111
+By validator:
+  nwbinspector: 549
+  dandi: 111
+By standard:
+  N/A: 549
+  DANDI-LAYOUT: 111
+2026-12-23 14:18:57,960 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.17.47Z-3786.log
+2026-12-23 14:18:58,672 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.18.58Z-29125.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
